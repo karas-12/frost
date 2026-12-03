@@ -1,1 +1,8 @@
-{ "name": "frost-site", "version": "1.0.0", "private": true, "scripts": { "start": "node lib/frost.js" }, "engines": { "node": "26.x" } }
+{
+  "name": "frost-site",
+  "version": "1.0.0",
+  "private": true,
+  "main": "lib/frost.js",
+  "scripts": { "start": "node lib/frost.js" },
+  "engines": { "node": "26.x" }
+}
