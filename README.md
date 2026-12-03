@@ -1,7 +1,7 @@
 # FROST على Vercel
 
 ## 1) ارفع المشروع على GitHub
-ارفع محتويات المجلد (server.js, package.json, vercel.json, مجلد api, مجلد public, .gitignore, .env.example, README.md). لا ترفع .env ولا data.
+ارفع محتويات المجلد (lib, package.json, vercel.json, مجلد api, مجلد public, .gitignore, .env.example, README.md). لا ترفع .env ولا data.
 تأكد أن `api/[...all].js` رُفع (الاسم فيه أقواس).
 
 ## 2) أنشئ قاعدة البيانات (Upstash Redis)
