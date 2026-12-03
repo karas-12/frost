@@ -1,3 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9d5ff"/><stop offset="1" stop-color="#a855f7"/></linearGradient><filter id="f"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<g filter="url(#f)" fill="url(#g)" stroke="#f5e9ff" stroke-width="1"><path d="M28 14h48l-5 12H44v14h24l-4 12H44v34H30z"/><circle cx="82" cy="18" r="4"/><circle cx="20" cy="82" r="3"/></g>
-<g stroke="#e9d5ff" stroke-width="2" stroke-linecap="round"><path d="M82 8v20M72.5 13l19 10M72.5 23l19-10"/></g></svg>
